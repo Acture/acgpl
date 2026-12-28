@@ -1,4 +1,6 @@
-# Ac’s Common General Public License, Version 1.0 (ACGPL-1.0)
+# ACGPL - No Predatory
+
+Ac’s Common General Public License, Version 1.0 (ACGPL-1.0)
 
 **Discussion draft only.** This [draft](LICENSE) has not undergone legal
 review and is not a final release.

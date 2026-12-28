@@ -1,0 +1,101 @@
+Ac’s Common General Public License, Version 1.0 (ACGPL-1.0)
+DRAFT FOR DISCUSSION ONLY. Not a final release. No legal review to date.
+SPDX-License-Identifier: LicenseRef-ACGPL-1.0
+
+PREAMBLE & STATEMENT OF PRINCIPLE
+The copyright holder(s) support open AI research and recognize training AI
+models on publicly available code and data as a legitimate practice of the
+shared software commons. This License does NOT oppose AI training, commercial
+use, or AI-assisted development in general; non-predatory individuals,
+researchers, and organizations are expressly granted the right to study,
+train on, modify, and build upon this Program under the reciprocal terms
+below.
+
+What this License excludes is predatory asymmetry: closed-source AI providers
+that harvest the open-source commons while restricting or denying normal
+public and independent use—reserving full capabilities for their own internal
+employees or privileged insiders.
+
+NOTICE
+This is an independent, source-available reciprocal license and is NOT an
+OSI-approved or FSF-approved open source license.
+
+===========================================================================
+TERMS AND CONDITIONS
+===========================================================================
+
+1. Definitions.
+   (a) "Program" means the copyrightable work licensed under this License,
+       including source code, documentation, and any derivative work thereof.
+   (b) "Corresponding Source" means all source code, build scripts, interface
+       definitions, and instructions needed to generate, install, and run the
+       Program or a modified version thereof.
+   (c) "Predatory Entity" (collectively, "Predatory Entities") means any legal
+       entity, organization, or affiliate thereof (including its parent
+       companies, subsidiaries, contractors, automated crawlers, and data
+       ingestion, training, or evaluation pipelines) that develops, trains,
+       fine-tunes, or deploys closed-source AI or foundation models benefiting
+       from publicly available community source code or data, while
+       restricting or denying normal public or independent use (including
+       research or pre-training capabilities) of such models that it retains
+       for its own internal employees or privileged affiliates.
+       For illustration, Anthropic, PBC would qualify only if its conduct
+       met the criteria above. This example makes no finding that it does.
+   (d) "Predatory Tool" means any AI model, API, product, service, IDE
+       plugin, or coding agent operated, provided, or controlled by a
+       Predatory Entity. This definition applies whether access is direct
+       or through third-party proxies, routers, or cloud marketplaces,
+       regardless of any "zero-data-retention" or enterprise privacy settings.
+       For illustration, Claude, Claude Code, or the Anthropic API would
+       qualify only if operated, provided, or controlled by an entity that
+       meets Section 1(c). Naming a tool does not establish that it qualifies.
+
+2. Grant of License (Non-Predatory Parties Only).
+   Subject to strict compliance with Sections 3, 4, and 6, the copyright
+   holder(s) hereby grant to any person or entity that is NOT a Predatory
+   Entity a worldwide, royalty-free, non-exclusive copyright and patent
+   license to use, copy, study, train AI models on, modify, convey, and
+   distribute the Program, commercially or non-commercially.
+
+3. Reciprocal Source Disclosure (Distribution and Network Interaction).
+   (a) Distribution: If you convey or distribute the Program or a modified
+       version thereof, you must license the entire work as a whole under
+       this License (ACGPL-1.0) and make the Corresponding Source available
+       to recipients at no charge.
+   (b) Network Interaction: If you modify the Program and allow users to
+       interact with it remotely through a computer network, you must
+       prominently offer all users interacting with it over the network an
+       opportunity to receive the Corresponding Source of your modified
+       version from a network server at no charge under this License.
+
+4. Exclusion of Predatory Entities and Predatory Tools.
+   (a) No Rights for Predatory Entities: No license, permission, or right of
+       any kind is granted under this License to any Predatory Entity to
+       access, copy, store, study, run, modify, convey, distribute, scrape,
+       index, benchmark, evaluate, or train any AI model on the Program.
+   (b) Prohibition on Predatory Tools (Third-Party Licensees): As an express
+       condition of this License, no licensee—including otherwise permitted
+       individuals or organizations—may input, submit, upload, or otherwise
+       process the Program using any Predatory Tool for reading, analysis,
+       modification, refactoring, code generation, or review.
+
+5. Reservation of TDM Rights Against Predatory Entities.
+   While affirming open and non-predatory AI training under Section 2, the
+   copyright holder(s) expressly reserve all rights regarding Text and Data
+   Mining (TDM) specifically against Predatory Entities and Predatory Tools,
+   including under Article 4(3) of EU Directive (EU) 2019/790 (DSM Directive)
+   and any equivalent statutory exception in any jurisdiction.
+
+6. No Removal of Terms; Automatic Termination.
+   You may not impose any further restrictions that conflict with this
+   License, nor may you remove, alter, or waive Sections 1, 3, 4, 5, or 6.
+   Any violation of this License immediately and automatically terminates
+   your rights under this License.
+
+7. Disclaimer of Warranty and Limitation of Liability.
+   THE PROGRAM IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE COPYRIGHT HOLDERS OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES,
+   OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+   PROGRAM OR THE USE OR OTHER DEALINGS IN THE PROGRAM.
